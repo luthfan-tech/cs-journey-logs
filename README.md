@@ -158,11 +158,29 @@ My routine is flexible because college classes, assignments, and personal respon
 
 - Make an honest GitHub commit when I complete meaningful work.
 - Commit code, project progress, notes, documentation, or a useful refactor—not empty changes.
-- Write a short learning log in `logs/` after a study session or at the end of the day.
+- Write a short learning log (`Day-XX.md`) after a study session or at the end of the day.
 - Build small projects alongside tutorials and courses.
 - Review difficult concepts instead of rushing through them.
 - Learn cybersecurity only in legal and authorized environments.
 - Prioritize consistency over unrealistic daily targets.
+
+---
+
+## 📓 Daily Logs (`Day-00.md` – `Day-30.md`)
+
+- [Day 00](Day-00.md) | [Day 01](Day-01.md) | [Day 02](Day-02.md) | [Day 03](Day-03.md) | [Day 04](Day-04.md) | [Day 05](Day-05.md) | [Day 06](Day-06.md) | [Day 07](Day-07.md)
+- [Day 08](Day-08.md) | [Day 09](Day-09.md) | [Day 10](Day-10.md) | [Day 11](Day-11.md) | [Day 12](Day-12.md) | [Day 13](Day-13.md) | [Day 14](Day-14.md) | [Day 15](Day-15.md)
+- [Day 16](Day-16.md) | [Day 17](Day-17.md) | [Day 18](Day-18.md) | [Day 19](Day-19.md) | [Day 20](Day-20.md) | [Day 21](Day-21.md) | [Day 22](Day-22.md) | [Day 23](Day-23.md)
+- [Day 24](Day-24.md) | [Day 25](Day-25.md) | [Day 26](Day-26.md) | [Day 27](Day-27.md) | [Day 28](Day-28.md) | [Day 29](Day-29.md) | [Day 30](Day-30.md)
+
+## 📁 Project Structure
+
+```text
+cs-journey-logs/
+├── Day-00.md ... Day-30.md   # Daily full-stack & cybersecurity study logs (31 files)
+├── .gitignore                # Ignores OS and editor files
+└── README.md                 # Learning journey overview and roadmap
+```
 
 ---
 
@@ -174,6 +192,12 @@ My routine is flexible because college classes, assignments, and personal respon
 - Strengthen CS fundamentals through college subjects and independent practice.
 - Improve communication and confidence alongside technical skills.
 - Use this repository as evidence of steady growth—not as a streak counter.
+
+## 📸 Screenshots / Demo
+
+<!-- TODO: Optional — add screenshots of study notes or authorized lab outputs -->
+
+- **Notes & Lab Log Preview:** `![Journey Log Preview](path/to/screenshot-preview.png)`
 
 > No fake claims. No fake experience. No rushed expertise.  
 > Just real learning, real code, real notes, and steady improvement.

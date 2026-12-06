@@ -1,4 +1,4 @@
-##Day 4 Complete Notes:
+## Day 4 Complete Notes:
 
 #Part - 01
 
@@ -16,21 +16,21 @@
 
 **3. Creating Card Style
 
-'''
+```
 background: #f0f0f0;
 padding: 10px 16px;
 border-radius: 6px;
-'''
+```
 
 -background → Gives the card a background color
 -padding → Adds space inside the card
 -border-radius → Makes the corners rounded
 
 **4. Smooth Hover Effect:
-'''
+```
 transition: 0.3s;
 transform: translateY(-3px);
-'''
+```
 
 -transition: 0.3s → Makes the change smooth (0.3 seconds)
 -transform: translateY(-3px) → Moves the element 3px upward on hover
