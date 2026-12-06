@@ -29,7 +29,7 @@ JavaScript can create new HTML elements and add them to the page dynamically.
 
 Example;
 script.js:
-'''
+```
 // Skills Array
 const skills = ["Python", "SQL", "HTML", "CSS", "JavaScript", "Git", "Networking"];
 
@@ -64,7 +64,7 @@ for (let project of projects) {
   li.textContent = `${project.title} (${project.tech})`;
   projectList.appendChild(li);
 }
-'''
+```
 
 Part - 02
 

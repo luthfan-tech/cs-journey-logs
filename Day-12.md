@@ -45,7 +45,7 @@ Todo List is just: Create element → Add it → Delete it when needed.
 
 Code;
 1.Basic HTML structure:
-'''
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -65,10 +65,10 @@ Code;
   <script src="todo.js"></script>
 </body>
 </html>
-'''
+```
 
 2. Basic CSS (simple and clean):
-'''
+```
 body {
   font-family: Arial, sans-serif;
   background: #f4f4f4;
@@ -100,10 +100,10 @@ li {
   justify-content: space-between;
   align-items: center;
 }
-'''
+```
 
 3.JavaScript (Core Logic):
-'''
+```
 const input = document.querySelector("#todoInput");
 const addBtn = document.querySelector("#addBtn");
 const todoList = document.querySelector("#todoList");
@@ -130,7 +130,7 @@ addBtn.addEventListener("click", function () {
   todoList.appendChild(li);
   input.value = "";
 });
-'''
+```
 
 Part - 02
 

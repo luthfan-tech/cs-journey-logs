@@ -1,4 +1,4 @@
-**Part - 01
+Part - 01
 
 **Day 5 Notes – Introduction to JavaScript
 
@@ -9,30 +9,30 @@ JavaScript makes websites interactive.
 -JavaScript = Behavior
 
 2.How to link JavaScript
-'''
+```
 <script src="script.js"></script>
-'''
+```
 -Always place it just before the closing </body> tag.
 
-'''
+```
 console.log()
 console.log("Hello");
-'''
+```
 -Used to print messages in the Browser Console.
 -Does not show anything on the webpage.
 -Very useful for testing and debugging.
 
 3.Variables:
 a.let
-'''
+```
 let name = "Lutfan";
-'''
+```
 -Can be changed later.
 
 b.const
-'''
+```
 const role = "Developer";
-'''
+```
 -Cannot be changed later (constant).
 
 4.Data Types (Basic)

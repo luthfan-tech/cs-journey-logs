@@ -31,7 +31,7 @@ We can add multiple interactions on the same element (complete + delete).
 code:
 
 todo.js:
-'''
+```
 const input = document.querySelector("#todoInput");
 const addBtn = document.querySelector("#addBtn");
 const todoList = document.querySelector("#todoList");
@@ -75,10 +75,10 @@ input.addEventListener("keypress", function (e) {
     addTask();
   }
 });
-'''
+```
 
 todo.css:
-'''
+```
 body {
   font-family: Arial, sans-serif;
   background: #612c2c;
@@ -132,7 +132,7 @@ li button {
   margin-left: 10px;
 }
 
-'''
+```
 
 Part - 02
 
