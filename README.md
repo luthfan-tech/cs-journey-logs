@@ -193,11 +193,5 @@ cs-journey-logs/
 - Improve communication and confidence alongside technical skills.
 - Use this repository as evidence of steady growth—not as a streak counter.
 
-## 📸 Screenshots / Demo
-
-<!-- TODO: Optional — add screenshots of study notes or authorized lab outputs -->
-
-- **Notes & Lab Log Preview:** `![Journey Log Preview](path/to/screenshot-preview.png)`
-
 > No fake claims. No fake experience. No rushed expertise.  
 > Just real learning, real code, real notes, and steady improvement.
